@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-Web | Creative Board</title>
+    <meta name="description" content="A Spider-Gwen themed creative whiteboard">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="toolbar">
+        <div class="tool-group">
+            <input type="color" id="colorPicker" value="#FF2A5F" title="Web Color">
+            <div id="brushSizeLabel">10px</div>
+        </div>
+        <div class="tool-group">
+            <input type="range" id="brushSize" min="1" max="50" value="10" title="Web Thickness">
+        </div>
+        <div class="tool-group toggle-group">
+            <label for="messyMode" title="Glitch Mode">
+                <input type="checkbox" id="messyMode"> GLITCH
+            </label>
+        </div>
+        <div class="tool-separator"></div>
+        <button id="undoBtn" class="action-btn" title="Undo (Ctrl+Z)" disabled>Undo</button>
+        <button id="redoBtn" class="action-btn" title="Redo (Ctrl+Y)" disabled>Redo</button>
+        <div class="tool-separator"></div>
+        <button id="clearBtn" class="action-btn danger-btn" title="Dissolve Web">Clear</button>
+        <button id="saveBtn" class="action-btn primary-btn" title="Save Snapshot">Save</button>
+    </div>
+    
+    <div id="canvas-container">
+        <canvas id="whiteboard"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
